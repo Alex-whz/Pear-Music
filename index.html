@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoRhythm Music - 下一代智能音乐播放器</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+            color: #1d1d1f;
+            background-color: #fbfbfd;
+            /* 沿用你 App 的流光背景 */
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(162, 210, 255, 0.4) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(255, 175, 204, 0.3) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(205, 180, 219, 0.4) 0px, transparent 50%);
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        .hero-section {
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .app-icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 28px;
+            background: linear-gradient(135deg, #0071e3, #42a1ff);
+            box-shadow: 0 20px 40px rgba(0, 113, 227, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            color: white;
+            font-size: 64px;
+        }
+
+        h1 { font-weight: 800; letter-spacing: -1px; margin-bottom: 15px; background: linear-gradient(120deg, #1d1d1f, #434344); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        p.lead { color: #86868b; font-weight: 400; max-width: 600px; margin: 0 auto 40px; }
+
+        .btn-download {
+            background-color: #0071e3;
+            color: white;
+            border-radius: 980px;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: 500;
+            border: none;
+            box-shadow: 0 10px 30px rgba(0, 113, 227, 0.25);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+        }
+        .btn-download:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 20px 40px rgba(0, 113, 227, 0.4); color: white; background-color: #0077ed; }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            border-radius: 24px;
+            padding: 40px;
+            height: 100%;
+            border: 1px solid rgba(255,255,255,0.8);
+            transition: transform 0.3s;
+        }
+        .feature-card:hover { transform: translateY(-10px); background: rgba(255,255,255,0.9); }
+        .feature-icon { font-size: 40px; color: #0071e3; margin-bottom: 20px; }
+
+        .screenshot-container {
+            margin-top: 80px;
+            border-radius: 20px;
+            box-shadow: 0 40px 80px rgba(0,0,0,0.15);
+            overflow: hidden;
+            border: 10px solid rgba(255,255,255,0.8);
+            background: white;
+        }
+        
+        footer { margin-top: 100px; padding: 40px 0; border-top: 1px solid rgba(0,0,0,0.05); color: #86868b; font-size: 14px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <section class="hero-section container">
+        <div class="app-icon">
+            <span class="material-icons" style="font-size: 64px;">equalizer</span>
+        </div>
+        <h1 class="display-3">AlgoRhythm Music</h1>
+        <p class="lead">智能推荐，心随律动。专为桌面打造的下一代音乐体验。</p>
+        
+        <a href= “链接:https://pan.baidu.com/s/1iIkFAk4yea7dpxKrNV63Kw?pwd=zihr 提取码:zihr 复制这段内容后打开百度网盘手机App，操作更方便哦nqma.com" target="_blank" class="btn-download">
+            <span class="material-icons me-2">download</span> Download for Windows
+        </a>
+        <div class="mt-3 text-muted small">适用于 Windows 10/11 • v1.0.0 • 免安装绿色版</div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="screenshot-container">
+                    <img src="https://via.placeholder.com/1200x700?text=App+Screenshot+Here" class="img-fluid" alt="App Interface">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="feature-card text-center">
+                    <span class="material-icons feature-icon">auto_awesome</span>
+                    <h3>AI 智能推荐</h3>
+                    <p class="text-muted">基于音频特征分析，精准推荐符合你当下心情的每一首歌。</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card text-center">
+                    <span class="material-icons feature-icon">headphones</span>
+                    <h3>英语播客</h3>
+                    <p class="text-muted">内置 BBC、TED 等优质英语资源，边听歌边学习。</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card text-center">
+                    <span class="material-icons feature-icon">cloud_upload</span>
+                    <h3>私有云库</h3>
+                    <p class="text-muted">支持上传你自己的 MP3，建立专属的本地+云端音乐库。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 AlgoRhythm Music. Designed for Graduation Project.</p>
+    </footer>
+
+</body>
+</html>
+
